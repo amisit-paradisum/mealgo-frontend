@@ -32,7 +32,6 @@ interface Settings {
   className: string
 }
 
-const API_KEY = 'fd185d8332d34309a4d21107f1927ffe'
 const ATPT_OFCDC_SC_CODE = 'G10'
 const SD_SCHUL_CODE = '7430310'
 
