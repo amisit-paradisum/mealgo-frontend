@@ -87,6 +87,8 @@ export function MealScreen({ onNavigate }: MealScreenProps) {
     dinner: 'text-orange-400',
   }
 
+  const API_KEY = 'fd185d8332d34309a4d21107f1927ffe'
+
   useEffect(() => {
     setIsClient(true)
   }, [])
